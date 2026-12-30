@@ -1,6 +1,6 @@
 {
   "name": "ep_padlist2",
-  "version": "2.1.121",
+  "version": "2.1.122",
   "description": "Etherpad plugin to display a list of pads.",
   "keywords": [
     "ep",
